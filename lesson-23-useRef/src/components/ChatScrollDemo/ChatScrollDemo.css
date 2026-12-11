@@ -1,0 +1,113 @@
+.chat-window {
+  overflow: hidden;
+  margin-bottom: 0.875rem;
+  border: 1px solid var(--border);
+  border-radius: 0.875rem;
+}
+
+.chat-contact {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem clamp(0.75rem, 3vw, 1.125rem);
+  border-bottom: 1px solid var(--border);
+  background: #fcfdfb;
+}
+
+.chat-avatar {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 50%;
+  color: #224f3e;
+  background: #dceee2;
+  font-size: 0.8125rem;
+  font-weight: 750;
+}
+
+.chat-contact-name {
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.chat-status {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.chat-status::before {
+  width: 0.4375rem;
+  height: 0.4375rem;
+  border-radius: 50%;
+  background: #268559;
+  content: "";
+}
+
+.chat-history {
+  height: 368px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  scrollbar-color: #9eb4a5 #eef3ee;
+  padding: 0.875rem clamp(0.75rem, 3vw, 1.25rem);
+  background: #f0f5ef;
+}
+
+.chat-history:focus-visible {
+  outline-offset: -3px;
+}
+
+.chat-date {
+  margin-bottom: 0.875rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 650;
+  text-align: center;
+}
+
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chat-message {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.125rem 0.75rem;
+  max-width: min(91%, 33rem);
+  padding: 0.5rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 0.875rem;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.chat-message--incoming {
+  align-self: flex-start;
+  border-color: #dce5dc;
+  border-bottom-left-radius: 0.25rem;
+  background: var(--surface);
+}
+
+.chat-message--outgoing {
+  align-self: flex-end;
+  border-color: #c9e6d2;
+  border-bottom-right-radius: 0.25rem;
+  background: #dcefe1;
+}
+
+.chat-message time {
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

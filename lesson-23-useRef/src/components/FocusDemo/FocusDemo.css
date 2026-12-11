@@ -1,0 +1,22 @@
+.focus-demo-field {
+  display: grid;
+  gap: 0.375rem;
+  margin-bottom: 0.875rem;
+}
+
+.focus-demo-field label {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.focus-demo-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 0.65rem;
+  color: inherit;
+  background: #f7faf6;
+}
