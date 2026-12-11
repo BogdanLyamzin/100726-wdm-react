@@ -1,0 +1,41 @@
+.price-display {
+  margin-bottom: 0.875rem;
+  border: 1px solid var(--border);
+  border-radius: 0.875rem;
+  background: #f7faf6;
+}
+
+.price-product {
+  padding: 0.875rem 1rem 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 650;
+}
+
+.price-current {
+  padding: 0 1rem 0.875rem;
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.price-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: 0.75rem 1rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.price-details dt {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.price-details dd {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 650;
+}

@@ -1,0 +1,44 @@
+.timer-display {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.875rem;
+  padding: clamp(0.75rem, 3vw, 1.25rem);
+  border: 1px solid var(--border);
+  border-radius: 0.875rem;
+  background: #f7faf6;
+}
+
+.timer-value {
+  font-size: clamp(1.75rem, 6vw, 3rem);
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.timer-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+
+.timer-status::before {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #8a9b91;
+  content: "";
+}
+
+.timer-status[data-running="true"] {
+  color: var(--accent);
+}
+
+.timer-status[data-running="true"]::before {
+  background: #268559;
+}
